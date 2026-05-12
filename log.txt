@@ -1,0 +1,5 @@
+System started!
+Added 3 components to circuit.
+Impedance calculated.
+Data encrypted and saved to saved_data.txt
+System stopped!
